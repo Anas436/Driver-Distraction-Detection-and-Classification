@@ -557,13 +557,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ---
 
 ## Contact
-
-**Project Maintainer:** Fahim Faiyaz
-
-- Email: faiyazfahim743@gmail.com
-- LinkedIn: [https://www.linkedin.com/in/fahim-faiyaz](https://www.linkedin.com/in/fahim-faiyaz)
-- GitHub: [https://github.com/07fahim](https://github.com/07fahim)
-
 **Project Links:**
 - Repository: [https://github.com/07fahim/Driver-Distraction-Detection-and-Classification](https://github.com/07fahim/Driver-Distraction-Detection-and-Classification)
 - Gradio App: [https://huggingface.co/spaces/yeager07/distracted-driving-detection](https://huggingface.co/spaces/yeager07/distracted-driving-detection)
